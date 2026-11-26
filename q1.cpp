@@ -1,17 +1,22 @@
 #include <iostream>
 using namespace std;
 
+void printLine(char ch, int n)
+{
+    for (int i = 1; i <= n; i++)
+    {
+        cout << ch;
+    }
+    cout << endl;
+}
+
 int main()
 {
-    int n;
+    string name = "Sharik";
 
-    cout << "Enter a number: ";
-    cin >> n;
-
-    for (int i = 1; i <= 10; i++)
-    {
-        cout << n << " x " << i << " = " << n * i << endl;
-    }
+    printLine('*', 20);
+    cout << name << endl;
+    printLine('*', 20);
 
     return 0;
 }
